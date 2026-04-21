@@ -10,24 +10,30 @@ function App() {
   })
 
   return (
-    <Box sx={{margin: "1em"}}>
+    <Box
+      sx={{
+        margin: "1em",
+        width: "stretch",
+        height: "stretch",
+      }}
+    >
 
-    <ThemeProvider theme={darkTheme}>
-      <CssBaseline />
-      <Card
-        elevation={4}
-        sx={{
-          height: "100%",
-          width: "100%",
-          boxSizing: "border-box",
-        }}
+      <ThemeProvider theme={darkTheme}>
+        <CssBaseline />
+        <Card
+          elevation={4}
+          sx={{
+            height: "100%",
+            width: "100%",
+            boxSizing: "border-box",
+          }}
         >
-        <Typography variant="h1">
-          Hey
-        </Typography>
-      </Card>
-    </ThemeProvider>
-        </Box>
+          <Typography variant="h1">
+            Hey
+          </Typography>
+        </Card>
+      </ThemeProvider>
+    </Box>
   )
 }
 
